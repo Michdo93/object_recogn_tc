@@ -90,7 +90,7 @@
       </link>
       <pose frame=''>0.677841 -0.74496 0 0 -0 0</pose>
     </model>
-    <!--
+    
     <model name='coke_can'>
       <pose frame=''>-2 0 0.8 0 0 0</pose>
       <link name='link'>
@@ -111,6 +111,7 @@
           <geometry>
             <mesh>
               <uri>model://coke_can/meshes/coke_can.dae</uri>
+              <scale>1 1 1</scale>
             </mesh>
           </geometry>
           <surface>
@@ -140,6 +141,7 @@
           <geometry>
             <mesh>
               <uri>model://coke_can/meshes/coke_can.dae</uri>
+              <scale>1 1 1</scale>
             </mesh>
           </geometry>
         </visual>
@@ -148,6 +150,7 @@
       </link>
       <pose frame=''>0.448733 -0.940951 0 0 -0 0</pose>
     </model>
+    <!--
     <model name='hammer'>
         <pose frame=''>-2 0.2 0.8 0 0 1.57</pose>
       <static>1</static>
@@ -184,7 +187,7 @@
       </link>
       <pose frame=''>0.421076 -1.35061 0 0 -0 0</pose>
     </model>
-    -->
+    
     <model name='beer'>
         <pose frame=''>-2 -0.2 0.8 0 0 0</pose>
       <link name='link'>
@@ -241,6 +244,6 @@
       </link>
       <pose frame=''>0.909868 -0.479815 0 0 -0 0</pose>
     </model>
-  
+    -->
 </world>
 </sdf>
