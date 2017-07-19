@@ -1,6 +1,6 @@
 source1:
-  type: OpenNI
-  module: 'object_recognition_core.io'
+  type: RosKinect
+  module: 'object_recognition_ros.io'
 
 sink1:
   type: TableVisualizer
