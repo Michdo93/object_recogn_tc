@@ -1,19 +1,22 @@
 <launch>
 	<!-- Example finding 3D poses of the objects detected -->
-	<arg name="camera_rgb_topic" default="/head_camera/rgb/image_raw" />
-	<arg name="camera_depth_imageraw_topic" default="/head_camera/depth_registered/image_raw" />
-	<arg name="camera_depth_camera_info_topic" default="/head_camera/depth_registered/camera_info" />
+	<!-- $roslaunch openni_launch openni.launch depth_registration:=true 
+	rosrun find_object_2d print_objects_detected
+	For only 2d sensors
+	rosrun find_object_2d find_object_2d image:=/head_camera/rgb/image_raw
+	-->
 	
 	<node name="find_object_3d" pkg="find_object_2d" type="find_object_2d" output="screen">
 		<param name="gui" value="true" type="bool"/>
 		<param name="settings_path" value="~/.ros/find_object_2d.ini" type="str"/>
 		<param name="subscribe_depth" value="true" type="bool"/>
+		<param name="session_path" value="$(find object_recogn_tc)/saved_pictures2d/coke_sessin_360.bin" type="str"/>
 		<param name="objects_path" value="" type="str"/>
 		<param name="object_prefix" value="object" type="str"/>
 		
-		<remap from="rgb/image_rect_color" to="$(arg camera_rgb_topic)"/>
-		<remap from="depth_registered/image_raw" to="$(arg camera_depth_imageraw_topic)"/>
-		<remap from="depth_registered/camera_info" to="$(arg camera_depth_camera_info_topic)"/>
+		<remap from="rgb/image_rect_color" to="/head_camera/rgb/image_raw"/>
+		<remap from="depth_registered/image_raw" to="/head_camera/depth_registered/image_raw"/>
+		<remap from="depth_registered/camera_info" to="/head_camera/depth_registered/camera_info"/>
 	</node>
 	
 	<!-- Example of tf synchronisation with the objectsStamped message -->
