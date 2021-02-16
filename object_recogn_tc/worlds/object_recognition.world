@@ -20,7 +20,7 @@
     <include>
       <uri>model://coke_can</uri>
       <name>coke_can</name>
-      <pose frame="">-2.0 0 0.81 0 0 0</pose>
+      <pose frame="world">-2.0 0 1.0 0 0 0</pose>
     </include>
 
 
